@@ -1,7 +1,18 @@
 # 💫 About Me:
-💻 I’ve worked on: MERN stack and frontend development (React.js, Next.js, Tailwind, Redux)<br><br>🎯 I’m currently focusing on: Data Structures & Algorithms (C++), System Design, and Design Patterns<br><br>🤝 I’m looking to collaborate on: Backend-heavy MERN projects, scalable systems, and open-source contributions<br><br>🚀 I’m actively preparing for: SDE roles (FAANG-focused), especially Amazon SDE-1<br><br>🌱 I’m currently learning: Low-level & high-level system design, SOLID principles, and clean architecture<br><br>💬 Ask me about: React, Next.js, DSA in C++, OOPs, Design Patterns, and MERN stack<br><br>⚡ Fun fact: I enjoy optimizing code and breaking down complex system design problems into simple components<br>
 
+💻 **Experience:** MERN Stack, React.js, Next.js, Node.js, and backend development.
 
+🧠 **Problem Solving:** 500+ problems solved across LeetCode and GeeksforGeeks using C++.
+
+⚙️ **Core Interests:** Data Structures & Algorithms, OOP, System Design, and Design Patterns.
+
+🚀 **Currently Exploring:** Scalable backend systems, multithreading, SOLID principles, and clean architecture.
+
+🤝 **Open to:** Software Engineering opportunities and collaborative development projects.
+
+💬 **Ask me about:** C++, DSA, OOP, JavaScript, React.js, Node.js, and REST APIs.
+
+⚡ **Fun Fact:** I enjoy solving complex problems and understanding how systems work under the hood.
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/shivamnalge/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/shivamnalge) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/ShivamNalge06) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shivamnalge0610@gmail.com) 
 
